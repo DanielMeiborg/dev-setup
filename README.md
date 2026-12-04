@@ -21,5 +21,5 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/DanielMeiborg/dev-setup/ma
 ```
 
 ## Optional, separate from install.sh
-- `gnome-console/install.sh`: GNOME Console with Catppuccin Mocha colors and JetBrains Mono (dconf export). Assumes a desktop session.
+- `gnome-console/install.sh`: GNOME Console from Flathub (>= 47 for custom themes) with Catppuccin Mocha colors and JetBrains Mono. Assumes a desktop session.
 - `claude-code/install.sh`: Claude Code `settings.json` and Catppuccin themes into `~/.claude`. No credentials, skills or plugins included.
