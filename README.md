@@ -19,3 +19,7 @@ It currently supports apt and pacman as package managers. It requires sudo, git 
 ```sh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/DanielMeiborg/dev-setup/main/install.sh)"
 ```
+
+## Optional, separate from install.sh
+- `gnome-console/install.sh`: GNOME Console with Catppuccin Mocha colors and JetBrains Mono (dconf export). Assumes a desktop session.
+- `claude-code/install.sh`: Claude Code `settings.json` and Catppuccin themes into `~/.claude`. No credentials, skills or plugins included.

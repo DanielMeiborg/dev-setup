@@ -1,0 +1,6 @@
+{
+  "theme": "custom:catppuccin-mocha",
+  "agentPushNotifEnabled": true,
+  "maxProseWidth": 85,
+  "enableWorkflows": true
+}
