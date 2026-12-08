@@ -1,0 +1,70 @@
+// Ported from VS Code keybindings (German keyboard: ö = ;  ä = '  # = \)
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-ö": "workspace::ToggleLeftDock",
+      "ctrl-;": "workspace::ToggleLeftDock",
+      "ctrl-ä": "workspace::ToggleBottomDock",
+      "ctrl-'": "workspace::ToggleBottomDock",
+      "ctrl-#": "workspace::ToggleRightDock",
+      "ctrl-\\": "workspace::ToggleRightDock",
+      "ctrl-shift-w": "pane::CloseActiveItem",
+      "ctrl-alt-b": "workspace::ToggleRightDock",
+      "ctrl-alt-t": "terminal_panel::Toggle",
+      "ctrl-shift-x": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    // Same dock bindings at a deeper context so they beat Zed's defaults in the editor/terminal
+    "context": "Editor || Terminal",
+    "bindings": {
+      "ctrl-ö": "workspace::ToggleLeftDock",
+      "ctrl-;": "workspace::ToggleLeftDock",
+      "ctrl-ä": "workspace::ToggleBottomDock",
+      "ctrl-'": "workspace::ToggleBottomDock",
+      "ctrl-#": "workspace::ToggleRightDock",
+      "ctrl-\\": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-shift-w": "pane::CloseActiveItem",
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePreviousItem"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-w": "editor::SelectLargerSyntaxNode",
+      "ctrl-j": "editor::ToggleComments",
+      "ctrl-shift-l": "editor::MoveToEndOfLine",
+      "ctrl-d ctrl-d": "editor::DeleteLine"
+    }
+  },
+  {
+    "context": "SkillCreator",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow"
+    }
+  },
+  {
+    "context": "SkillCreator > Editor",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow"
+    }
+  },
+  {
+    "context": "SettingsWindow",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow"
+    }
+  },
+  {
+    "unbind": {
+      "ctrl-shift-w": "workspace::CloseWindow"
+    }
+  }
+]

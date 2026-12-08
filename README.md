@@ -23,3 +23,4 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/DanielMeiborg/dev-setup/ma
 ## Optional, separate from install.sh
 - `gnome-console/install.sh`: GNOME Console from Flathub (>= 47 for custom themes) with Catppuccin Mocha colors and JetBrains Mono. Assumes a desktop session.
 - `claude-code/install.sh`: Claude Code `settings.json` and Catppuccin themes into `~/.claude`. No credentials, skills or plugins included.
+- `zed/install.sh`: Zed `settings.json` and `keymap.json` into `~/.config/zed`, with JetBrains Mono and Atkinson Hyperlegible Next. Keybindings assume a German keyboard.
